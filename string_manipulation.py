@@ -1,25 +1,24 @@
-
-# Student Name: Ayden Suarez
-# Course: CMP 131
-# Week: 12
-# Lab: 1
-# Assignment: String Manipulation
-# Date: December 9, 2026
+#Student Name: Ayden Suarez
+#Course: CMP 131
+#Week: 12
+#Lab: 1
+#Assignment: String Manipulation
+#Date: December 9, 2026
 
 def main():
     print("=" * 45)
-    print("       STRING MANIPULATION PROGRAM")
+    print("STRING MANIPULATION PROGRAM")
     print("=" * 45)
 
     while True:
-        original_string = input("\nEnter a sentence or phrase: ")
+        original_string = input("Enter a sentence or phrase: ")
         if original_string.strip() == "":
             print("Error: You must enter a valid sentence or phrase.")
         else:
             break
     stripped_string = original_string.strip()
 
-    print("\nSTRING CLEANUP")
+    print("STRING CLEANUP")
     print("-" * 30)
     print(f'Original string: "{original_string}"')
     print(f'Stripped string: "{stripped_string}"')
